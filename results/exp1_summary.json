@@ -1,0 +1,16 @@
+{
+  "experiment": "exp1_paper_mms",
+  "k": 2,
+  "slope_Linf_asym": 2.032160,
+  "slope_L2_asym": 2.003025,
+  "cond_exponent": -5.000465,
+  "gci_p_volume": 2.199471,
+  "gci_fine_rel": 2.682356e-05,
+  "gci_medium_rel": 1.232130e-04,
+  "gci_asymptotic_ratio": 1.000077,
+  "u_max_M400": 4.8170970821e-04,
+  "u_max_exact": 4.8170916433e-04,
+  "M400_n_dof": 160000,
+  "M400_nnz": 2060852,
+  "M400_density_pct": 0.008050
+}

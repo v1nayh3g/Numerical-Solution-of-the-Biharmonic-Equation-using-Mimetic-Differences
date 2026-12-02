@@ -1,0 +1,3 @@
+[submodule "external/mole"]
+	path = external/mole
+	url = https://github.com/csrc-sdsu/mole.git

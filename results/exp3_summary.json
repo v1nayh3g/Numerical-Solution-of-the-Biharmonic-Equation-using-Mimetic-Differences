@@ -1,0 +1,12 @@
+{
+  "rect_2x1_rate_Linf_finest": 1.998189,
+  "rect_2x1_rate_L2_finest": 1.999579,
+  "corner_x_first_sym_M80": 8.221201e-14,
+  "corner_average_sym_M80": 8.221201e-14,
+  "corner_x_first_Linf_M80": 1.027423e-03,
+  "corner_average_Linf_M80": 1.027423e-03,
+  "k4_Linf_M80": 1.411365e-05,
+  "k4_L2_M80": 5.971620e-06,
+  "k4_rate_Linf_40_80": 0.962576,
+  "k4_rate_L2_40_80": 0.950634
+}
