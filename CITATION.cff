@@ -1,7 +1,14 @@
 cff-version: 1.2.0
-message: "If you use this code, please cite the report below."
+message: "If you use this software, please cite both the software release and the accompanying CSRC report."
 title: "Numerical Solution of the Biharmonic Equation using Mimetic Differences"
+version: "1.0.0"
+date-released: 2026-12-02
 type: software
+abstract: >-
+  MATLAB and GNU Octave solver, verification experiments, publication figures,
+  and interactive web explorer for the 2D clamped-plate biharmonic equation
+  using second-order mimetic operators from the MOLE library (CSRC Report
+  CSRCR2026-13).
 authors:
   - family-names: Hegde
     given-names: Vinayaka
@@ -10,6 +17,7 @@ authors:
     given-names: Miguel A.
     affiliation: "Computational Science Research Center, San Diego State University"
 repository-code: "https://github.com/v1nayh3g/Numerical-Solution-of-the-Biharmonic-Equation-using-Mimetic-Differences"
+url: "https://v1nayh3g.github.io/Numerical-Solution-of-the-Biharmonic-Equation-using-Mimetic-Differences/"
 license: GPL-3.0-or-later
 keywords:
   - biharmonic equation
@@ -17,6 +25,7 @@ keywords:
   - MOLE
   - clamped plate
   - staggered grid
+  - partial differential equations
 preferred-citation:
   type: report
   title: "Numerical Solution of the Biharmonic Equation using Mimetic Differences"
